@@ -1,0 +1,17 @@
+name: Update Resume Gist
+
+on: push:
+
+jobs:
+  update-resume-gist:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v2
+
+      - name: Update Resume Gist
+        uses: exuanbo/actions-deploy-gist@v1
+        with:
+          token: ${{ secrets.TOKEN }}
+          gist_id: d6a247f405a10a75ee8e87ee4d455a8a
+          file_path: resume.json
