@@ -2,12 +2,12 @@
     "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
     "basics": {
         "name": "Nate Dryer",
-        "label": "Product Management Leader | Specializing in AI/ML Innovation, User-Centric Design, and Data-Driven Decision Making",
-        "image": "",
+        "label": "AI/ML Product Manager",
+        "image": "https://gravatar.com/dryern",
         "email": "nate@natedryer.com",
-        "phone": "(626) 223-0106",
+        "phone": "",
         "url": "https://natedryer.com",
-        "summary": "I have 10+ years of experience delivering digital B2B and consumer-facing solutions across various industries, including mobile banking, healthcare tech, and user experience management. My passion is to build products that people love to use and want to buy, by understanding their needs, pain points, and preferences, and by applying data-driven insights and user-centric design principles. I have a strong background in UX and Artificial Intelligence / Machine Learning (AI/ML), and I have led cross-functional teams to successfully launch innovative AI-powered solutions.",
+        "summary": "Product leader with 10+ years of experience in building and scaling innovative digital products. My passion lies in leveraging cutting-edge technologies and data-driven insights to build intuitive user experiences that solve complex problems and deliver measurable business value. I thrive in collaborative environments, leading cross-functional teams to turn ambitious visions into reality.",
         "location": {
             "address": "",
             "postalCode": "",
@@ -25,6 +25,21 @@
     },
     "work": [
         {
+            "name": "Freelance Consulting & AI Product Development",
+            "location": "San Francisco, CA",
+            "description": "",
+            "position": "Freelance Consultant/Founder",
+            "url": "https://aitrainers.io",
+            "startDate": "2022-01-10",
+            "endDate": "Present",
+            "summary": "",
+            "highlights": [
+                "Enhanced e-commerce client sales efficiency by 5% and improved Net Promoter Score (NPS) by 2 points by implementing AI-driven solutions that reduced response times, increased support availability, and clarified customer support processes. Utilized AI and Machine Learning expertise developed during a 6-month Deep Learning training to achieve these outcomes."
+                "Delivered custom AI solutions to clients across e-commerce, marketing, and small business sectors. Leveraged expertise in NLP, computer vision, and machine learning to develop tools that improved operational efficiency, customer satisfaction, and sales performance, driving measurable business impact."
+                "Founded AI Trainers, a community education initiative that began as a way to help a library deal with thier workload followig crushing budget-driven labor reductinos. Now leading accessible workshops at the Green Township Public Library, I'm empowering residents from all tech backgrounds to understand and utilize AI, enhancing the community's digital literacy."
+           ]
+        },
+        {
             "name": "Lyft",
             "location": "San Francisco, CA",
             "description": "",
@@ -37,7 +52,9 @@
                 "Spearheaded a cross-functional initiative to transform internal collaboration through strategic investments in AI-powered tools, resulting in a 40-point increase in NPS.",
                 "Conducted extensive UX research to align AI initiatives with user needs, securing $500K in additional funding.",
                 "Established a culture of user-centric, data-informed product development within the team."
-            ]
+                "Note: Left Lyft to temporariy relocate for family care. During this time, I successfully balanced personal commitments with a focused pursuit of AI expertise, positioning myself to lead product teams in developing impactful and user-centric AI-powered solutions."
+
+             ]
         },
         {
             "name": "Verint",
